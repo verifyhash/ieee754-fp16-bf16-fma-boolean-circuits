@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these mixed-precision FP16/BF16/FMA Boolean circuits, please cite this release."
+title: "IEEE-754 Binary16 (FP16), bfloat16 (BF16), and Exact Single-Rounded FMA Zero-NOT Boolean Circuits (23 Circuits: 19 Exhaustively Proven up to 2^32 + 4 Kissat SAT Miters)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/ieee754-fp16-bf16-fma-boolean-circuits"

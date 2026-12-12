@@ -1,0 +1,26 @@
+{
+  "title": "IEEE-754 Binary16 (FP16), bfloat16 (BF16), and Exact Single-Rounded FMA Zero-NOT Boolean Circuits (23 Circuits: 19 Exhaustively Proven up to 2^32 + 4 Kissat SAT Miters)",
+  "upload_type": "software",
+  "description": "<p>Twenty-three verified zero-NOT, zero-dead-gate straight-line Boolean circuits over {AND, XOR, XNOR} for AI/PPML/FHE mixed-precision floating-point arithmetic: IEEE-754 binary16 (fp16_add, fp16_mul, fp16_div, fp16_sqrt, fp16_to_fp32, fp32_to_fp16), Brain Floating-Point bfloat16 (bf16_add, bf16_mul, bf16_sqrt, fp32_to_bf16), and exact single-rounded IEEE-754 Fused Multiply-Add (fp16_fma: 1,370 AND at AD=144 [min_and] or 1,686 AND at AD=95 [min_ad]; Tensor-Core bf16_fma_fp32: 1,586 AND at AD=167 [min_and] or 2,033 AND at AD=97 [min_ad]). Nineteen of 23 circuits are exhaustively proven over every possible input (5 x 2^16 = 65,536 and 14 x 2^32 = 60,129,542,144 evaluations, 0 errors), and all 4 FMA circuits are formally verified via 4 self-contained Kissat 4.0.4 Tseitin SAT miters (all UNSAT, including min_and===min_ad over all 2^48 and 2^64 inputs and fp16_fma mul/add specialization miters) plus exact rational verification.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "IEEE-754",
+    "FP16",
+    "binary16",
+    "bfloat16",
+    "BF16",
+    "FMA",
+    "fused multiply-add",
+    "PPML",
+    "FHE",
+    "MPC",
+    "Boolean circuit",
+    "AND-depth"
+  ],
+  "version": "1.0.0"
+}
